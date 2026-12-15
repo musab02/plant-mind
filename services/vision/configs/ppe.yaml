@@ -1,0 +1,10 @@
+path: /Users/musab/PlantMind/services/vision/data/ppe
+train: images/train
+val: images/val
+
+names:
+  0: helmet
+  1: vest
+  2: no_helmet
+  3: no_vest
+  4: person

@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+runs/
+graphify-out/
+simulator/state.json
+services/*/data/*
+!services/*/data/.gitkeep
+services/*/artifacts/
+services/copilot/output/
+services/vision/static/heatmaps/frame-*.png

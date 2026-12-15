@@ -1,0 +1,244 @@
+{
+  "frames": [
+    {
+      "frame_id": "replay-00",
+      "filename": "frame_00_good_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "good",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_251.jpg"
+    },
+    {
+      "frame_id": "replay-01",
+      "filename": "frame_01_good_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "good",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_241.jpg"
+    },
+    {
+      "frame_id": "replay-02",
+      "filename": "frame_02_good_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "good",
+      "defect_class": "scratches",
+      "source_image": "scratches_297.jpg"
+    },
+    {
+      "frame_id": "replay-03",
+      "filename": "frame_03_good_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "good",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_299.jpg"
+    },
+    {
+      "frame_id": "replay-04",
+      "filename": "frame_04_good_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "good",
+      "defect_class": "scratches",
+      "source_image": "scratches_246.jpg"
+    },
+    {
+      "frame_id": "replay-05",
+      "filename": "frame_05_good_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "good",
+      "defect_class": "scratches",
+      "source_image": "scratches_286.jpg"
+    },
+    {
+      "frame_id": "replay-06",
+      "filename": "frame_06_defect_crazing.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "crazing",
+      "source_image": "crazing_246.jpg"
+    },
+    {
+      "frame_id": "replay-07",
+      "filename": "frame_07_defect_crazing.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "crazing",
+      "source_image": "crazing_244.jpg"
+    },
+    {
+      "frame_id": "replay-08",
+      "filename": "frame_08_defect_crazing.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "crazing",
+      "source_image": "crazing_248.jpg"
+    },
+    {
+      "frame_id": "replay-09",
+      "filename": "frame_09_defect_crazing.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "crazing",
+      "source_image": "crazing_275.jpg"
+    },
+    {
+      "frame_id": "replay-10",
+      "filename": "frame_10_defect_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_264.jpg"
+    },
+    {
+      "frame_id": "replay-11",
+      "filename": "frame_11_defect_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_258.jpg"
+    },
+    {
+      "frame_id": "replay-12",
+      "filename": "frame_12_defect_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_262.jpg"
+    },
+    {
+      "frame_id": "replay-13",
+      "filename": "frame_13_defect_inclusion.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "inclusion",
+      "source_image": "inclusion_266.jpg"
+    },
+    {
+      "frame_id": "replay-14",
+      "filename": "frame_14_defect_patches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "patches",
+      "source_image": "patches_297.jpg"
+    },
+    {
+      "frame_id": "replay-15",
+      "filename": "frame_15_defect_patches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "patches",
+      "source_image": "patches_295.jpg"
+    },
+    {
+      "frame_id": "replay-16",
+      "filename": "frame_16_defect_patches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "patches",
+      "source_image": "patches_267.jpg"
+    },
+    {
+      "frame_id": "replay-17",
+      "filename": "frame_17_defect_patches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "patches",
+      "source_image": "patches_291.jpg"
+    },
+    {
+      "frame_id": "replay-18",
+      "filename": "frame_18_defect_pitted_surface.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "pitted_surface",
+      "source_image": "pitted_surface_290.jpg"
+    },
+    {
+      "frame_id": "replay-19",
+      "filename": "frame_19_defect_pitted_surface.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "pitted_surface",
+      "source_image": "pitted_surface_245.jpg"
+    },
+    {
+      "frame_id": "replay-20",
+      "filename": "frame_20_defect_pitted_surface.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "pitted_surface",
+      "source_image": "pitted_surface_246.jpg"
+    },
+    {
+      "frame_id": "replay-21",
+      "filename": "frame_21_defect_pitted_surface.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "pitted_surface",
+      "source_image": "pitted_surface_296.jpg"
+    },
+    {
+      "frame_id": "replay-22",
+      "filename": "frame_22_defect_rolled-in_scale.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "rolled-in_scale",
+      "source_image": "rolled-in_scale_259.jpg"
+    },
+    {
+      "frame_id": "replay-23",
+      "filename": "frame_23_defect_rolled-in_scale.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "rolled-in_scale",
+      "source_image": "rolled-in_scale_268.jpg"
+    },
+    {
+      "frame_id": "replay-24",
+      "filename": "frame_24_defect_rolled-in_scale.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "rolled-in_scale",
+      "source_image": "rolled-in_scale_288.jpg"
+    },
+    {
+      "frame_id": "replay-25",
+      "filename": "frame_25_defect_rolled-in_scale.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "rolled-in_scale",
+      "source_image": "rolled-in_scale_263.jpg"
+    },
+    {
+      "frame_id": "replay-26",
+      "filename": "frame_26_defect_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "scratches",
+      "source_image": "scratches_294.jpg"
+    },
+    {
+      "frame_id": "replay-27",
+      "filename": "frame_27_defect_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "scratches",
+      "source_image": "scratches_273.jpg"
+    },
+    {
+      "frame_id": "replay-28",
+      "filename": "frame_28_defect_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "scratches",
+      "source_image": "scratches_295.jpg"
+    },
+    {
+      "frame_id": "replay-29",
+      "filename": "frame_29_defect_scratches.png",
+      "line_id": "Line 2",
+      "expected_category": "defect",
+      "defect_class": "scratches",
+      "source_image": "scratches_274.jpg"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+seed: 42
+imgsz: 224
+batch: 16
+epochs_defect: 8
+epochs_ppe: 5
+conf_threshold: 0.25
+patchcore_coreset_size: 400

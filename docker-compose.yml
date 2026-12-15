@@ -1,0 +1,89 @@
+services:
+  gateway:
+    image: plantmind-gateway:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: gateway
+    expose:
+      - "8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - CHROMA_PATH=/data/chroma
+      - AUDIT_LOG_PATH=/data/audit/audit.jsonl
+      - SESSION_SECRET_FILE=/run/plantmind/session_secret
+    volumes:
+      - plantmind_audit:/data/audit
+      - plantmind_chroma:/data/chroma
+      - plantmind_workorders:/app/services/copilot/output
+      - plantmind_cache:/root/.cache
+      - plantmind_runtime:/run/plantmind
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8000/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 25s
+
+  simulator:
+    image: plantmind-gateway:latest
+    pull_policy: never
+    command:
+      - sh
+      - -c
+      - |
+        if [ "${FAST_MODE:-false}" = "true" ] || [ "${FAST_MODE:-0}" = "1" ]; then
+          exec python -m simulator.simulator --fast --gateway http://gateway:8000 --port 8010
+        else
+          exec python -m simulator.simulator --gateway http://gateway:8000 --port 8010
+        fi
+    expose:
+      - "8010"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - FAST_MODE=${FAST_MODE:-false}
+      - SESSION_SECRET_FILE=/run/plantmind/session_secret
+    volumes:
+      - plantmind_runtime:/run/plantmind
+    depends_on:
+      gateway:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8010/sim/state"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - GATEWAY_URL=http://gateway:8000
+      - SIM_URL=http://simulator:8010
+    depends_on:
+      gateway:
+        condition: service_healthy
+      simulator:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8501/_stcore/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+volumes:
+  plantmind_audit:
+  plantmind_chroma:
+  plantmind_workorders:
+  plantmind_cache:
+  plantmind_runtime:
